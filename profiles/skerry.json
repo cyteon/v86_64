@@ -1,0 +1,24 @@
+{
+  "schema": "v86-machine/1",
+  "id": "skerry",
+  "name": "Skerry",
+  "os": {
+    "family": "custom",
+    "distro": "skerry",
+    "version": "1.0",
+    "arch": "x86_64",
+    "ui": "text"
+  },
+  "description": "An x86-64 operating system written from scratch in rust",
+  "machine": {
+    "memory_mb": 512,
+    "vram_mb": 8,
+    "acpi": true,
+    "boot_order": "cd,hd,fd",
+    "net_device_type": "ne2k",
+    "relay_url": ""
+  },
+  "media": {
+    "cdrom": { "url": "skerry.iso", "size": 23998464, "async": true }
+  }
+}
