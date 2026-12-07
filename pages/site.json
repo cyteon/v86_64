@@ -1,26 +1,17 @@
 {
-    "site_url": "https://portlandhodl.github.io/v86_64/",
-    "catalogue_url": "https://v86-64.qrsnap.io/catalogue.json",
-    "bundle": [
-        {
-            "profile": "alpine-virt.json",
-            "url": "https://dl-cdn.alpinelinux.org/alpine/v3.19/releases/x86_64/alpine-virt-3.19.9-x86_64.iso",
-            "file": "alpine-virt-3.19.9-x86_64.iso",
-            "sha256": "5389ca9c2ed206d9c1f7a92d213668de9c1c76493faf8cb1d7680a03cf9a0513"
-        }
-    ],
-    "moved": [
-        {
-            "page": "examples/bitcoin-wallet-check.html",
-            "to": "https://portlandhodl.github.io/wasm-bitcoin-tools/apps/bitcoin-wallet-check.html"
-        },
-        {
-            "page": "examples/anchorwatch-recovery.html",
-            "to": "https://portlandhodl.github.io/wasm-bitcoin-tools/apps/anchorwatch-recovery.html"
-        }
-    ],
-    "title": "v86_64 — 64-bit Linux in your browser",
-    "description": "A virtual machine manager for x86-64 Linux distributions, emulated in WebAssembly with a 64-bit JIT. Pick an ISO and boot it in your browser: nothing to install.",
-    "image": "og.jpg",
-    "image_alt": "An Alpine Linux root shell running in the v86_64 browser emulator"
+  "site_url": "https://cyteon.github.io/v86_64/",
+  "catalogue_url": "",
+  "bundle": [
+    {
+      "profile": "skerry.json",
+      "url": "https://raw.githubusercontent.com/cyteon/v86_64/master/images/skerry.iso",
+      "file": "skerry.iso",
+      "sha256": "083db24eb100e62ba0def71440cf6c11e1e3d1076cd1b3115734344e8577cdd7"
+    }
+  ],
+  "moved": [],
+  "title": "Skerry in your browser",
+  "description": "Skerry, an x86-64 operating system written from scratch in Rust, running in the browser on v86_64.",
+  "image": "og.jpg",
+  "image_alt": "Skerry running in the v86_64 browser emulator"
 }
