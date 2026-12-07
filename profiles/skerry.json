@@ -11,7 +11,7 @@
   },
   "description": "An x86-64 operating system written from scratch in rust",
   "machine": {
-    "memory_mb": 512,
+    "memory_mb": 128,
     "vram_mb": 8,
     "acpi": true,
     "boot_order": "cd,hd,fd",
