@@ -11,7 +11,7 @@
   ],
   "moved": [],
   "title": "Skerry in your browser",
-  "description": "Skerry, an x86-64 operating system written from scratch in Rust, running in the browser on v86_64.",
+  "description": "Skerry (an x86_64 operating system made from scratch in rust) on the web :O",
   "image": "og.jpg",
-  "image_alt": "Skerry running in the v86_64 browser emulator"
+  "image_alt": ""
 }
