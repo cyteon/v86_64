@@ -19,6 +19,6 @@
     "relay_url": ""
   },
   "media": {
-    "cdrom": { "url": "skerry.iso", "size": 23998464, "async": true }
+    "cdrom": { "url": "skerry.iso", "size": 23998464, "async": false }
   }
 }
